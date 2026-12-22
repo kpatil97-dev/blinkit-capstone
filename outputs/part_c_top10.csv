@@ -1,0 +1,11 @@
+district_id,state,district,z_growth,z_literacy,z_internet,score
+1225,West Bengal,Jainagar,2.3349,2.1200,1.1693,1.9207
+1130,Tamil Nadu,Jaigarh,2.4970,1.3896,0.5629,1.5845
+1150,Kerala,Surnagar,1.4684,1.1326,2.0833,1.5521
+1146,Kerala,Shivgarh,0.2341,1.6331,2.7161,1.3984
+1123,Tamil Nadu,Devora,1.4711,0.6456,1.4857,1.2279
+1148,Kerala,Devganj,1.4948,1.2678,0.7211,1.1946
+1210,Odisha,Bhaur,2.1119,1.6195,-0.8608,1.0724
+1125,Tamil Nadu,Lakpally,1.7750,1.0920,0.0490,1.0523
+1142,Kerala,Laknagar,0.2970,0.4562,2.2239,0.9229
+1167,Punjab,Ramwada,1.5425,1.2678,-0.3687,0.8868

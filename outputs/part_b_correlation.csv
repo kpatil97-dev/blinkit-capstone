@@ -1,0 +1,5 @@
+indicator,growth_pct,literacy_pct,internet_users_pct,per_capita_income_inr
+growth_pct,1.0000,0.1664,-0.0237,0.0356
+literacy_pct,0.1664,1.0000,0.4018,0.3111
+internet_users_pct,-0.0237,0.4018,1.0000,0.8077
+per_capita_income_inr,0.0356,0.3111,0.8077,1.0000

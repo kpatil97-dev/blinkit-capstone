@@ -1,0 +1,14 @@
+state_count_tier2 = 12
+top_state_by_growth = Tamil Nadu
+top_state_growth_pct = 15.7766
+top_state_by_literacy = Tamil Nadu
+top_state_literacy_pct = 81.8444
+top_state_by_internet = Kerala
+top_state_internet_pct = 46.9667
+corr_growth_literacy = 0.1664
+corr_growth_internet = -0.0237
+corr_literacy_internet = 0.4018
+corr_internet_income = 0.8077
+corr_literacy_income = 0.3111
+pairs_above_0_70 = internet_users_pct & per_capita_income_inr
+pairs_above_0_70_count = 1

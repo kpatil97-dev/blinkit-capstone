@@ -1,0 +1,4 @@
+demographics_raw.csv rows = 248
+digital_economy_raw.csv rows = 246
+sum of population_2011 = 375457282
+sum of per_capita_income_inr = 20888529
