@@ -26,6 +26,6 @@ def make_fingerprint():
 
 if __name__ == "__main__":
     lines = make_fingerprint()
-    with open("outputs/fingerprint.txt", "w") as f:
+with open("outputs/fingerprint.txt", "w") as f:
         f.write("\n".join(lines) + "\n")
-    print("\n".join(lines))
+        print("\n".join(lines))
